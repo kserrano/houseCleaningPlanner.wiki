@@ -13,4 +13,4 @@ Requirements
 * Frigo | 1 x 2 /week | Any
 * Freezer | 2 x /year | Any
 * Doors | 1 x /month | Any
- 
+* Dish washer | 1 x 3/month | Any
